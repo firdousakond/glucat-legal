@@ -1,0 +1,6 @@
+:root{color-scheme:light dark;--bg:#FEF6EF;--card:#fff;--ink:#1E293B;--soft:#475569;--muted:#5B6779;--link:#B24E18;--line:#F1EAE3}
+@media(prefers-color-scheme:dark){:root{--bg:#0F131E;--card:#1A1F2D;--ink:#F8FAFC;--soft:#CBD5E1;--muted:#A3AFC2;--link:#F3B24A;--line:#2C3242}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 "Plus Jakarta Sans",system-ui,sans-serif}
+main{max-width:44rem;margin:auto;padding:2rem 1rem 3rem}h1{line-height:1.2;margin:1rem 0 .25rem}h2{font-size:1.1rem;margin:0 0 .4rem}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1rem 1.25rem;margin-top:.75rem}
+p{margin:0;color:var(--soft)}.date{color:var(--muted);font-size:.875rem}a{color:var(--link)}nav a{margin-right:1rem}
